@@ -81,10 +81,25 @@ Exemplo inventado: Bento Jatobá foi batizado em Varjota em 1905. A paróquia de
 
 *Engana* porque a data de criação não diz o ano do primeiro livro nem onde os volumes estão hoje. Conferido em 29/12/2026 na região Araras: Varjota (09/02/2008) e Reriutaba (03/11/1936). Ninguém escreveu para as secretarias. Dica de [lucassoaresol](https://github.com/lucassoaresol), no [PR 223](https://github.com/jotage0410/genealogia-brasil/pull/223).
 
+## Paróquias da Diocese de Crato (Cariri)
+
+A [Diocese de Crato](https://diocesedecrato.org/paroquias/) lista suas paróquias por região forânea. A página de cada uma traz endereço, telefone ou WhatsApp e o nome do pároco. A diocese é de 1914 e cobre o Cariri: Crato, Juazeiro do Norte, Barbalha, Milagres, Abaiara, Brejo Santo, Mauriti, Missão Velha, Jardim, Várzea Alegre, Lavras da Mangabeira, Assaré, Campos Sales e outras. A consulta é gratuita e abriu sem cadastro ou código.
+
+Sirva-se dela para saber em que livro está um batismo ou um casamento. Muitas paróquias do Cariri são recentes, e o livro antigo ficou na paróquia de onde a nova saiu.
+
+1. Abra **Paróquias** e ache a da cidade. A página da paróquia dá o contato, não a data de criação.
+2. Para a data, procure o nome da paróquia com "anos" ou "jubileu" no próprio site, ou veja a tabela do verbete [Diocese do Crato](https://pt.wikipedia.org/wiki/Diocese_do_Crato) na Wikipédia, que dá o ano de criação de parte delas.
+3. O evento é anterior à paróquia? Rode `python3 ferramentas/lugar.py "CIDADE, CE"` para ver de que município a cidade saiu, e procure na paróquia de lá, no FamilySearch ou pela secretaria.
+
+Exemplo inventado: Rita Curió casou em 1955 na Vila do Ipê. A paróquia da Vila é de 1985, e a Vila foi distrito de outra cidade até 1957. O casamento está no livro da paróquia dessa outra cidade.
+
+*Engana* porque a data de criação não diz onde os livros estão hoje: alguns foram para a cúria, em Crato. O próprio site troca o nome de uma paróquia na mesma notícia ("Imaculado Coração" e "Imaculada Conceição"). Conferido em 29/12/2026: [Abaiara](https://diocesedecrato.org/abaiarenses-celebram-o-jubileu-de-prata-da-igreja-matriz-na-festa-da-pascoa/) tem paróquia só desde 06/01/1990. A cidade saiu de Milagres (IBGE), cuja paróquia é de 1850: é lá que se procura o que é de antes. Que os livros antigos estejam mesmo lá é dedução, ainda não conferida com a secretaria.
+
 ## Cuidados daqui
 
 - **O nome da cidade sai torto no índice.** Já vimos "Acaracu", "Acara - u" e até "Nicara - ú" para Acaraú. Deu zero com o lugar? Tire o lugar, ou procure por um pedaço do nome. O zero pode ser falso: em 12/2026, um prenome raro buscado com o lugar "Acaraú" deu zero, e a pessoa estava em dois nascimentos de lá, como mãe. Ela só apareceu na busca pelo marido, sem lugar.
 - **Cidade que mudou de nome ou de município.** Bela Cruz era Santa Cruz, distrito de Acaraú: registro antigo pode estar como Acaraú ou Santa Cruz. Marco aparece como "Marco, Santana", porque pertencia a Santana do Acaraú.
+- **Milagres tem xará na Paraíba.** Os livros "Nossa Senhora dos Milagres" fotografados pela [Biblioteca Britânica (EAP627)](https://eap.bl.uk/collection/EAP627-1-2/search) e pela Vanderbilt são de São João do Cariri, na Paraíba, e não de Milagres, no Ceará. A pista é "Cariri de Fora" no título. Visto em 29/12/2026.
 - **Coreaú se chamava Palma até 30/12/1943**, ou Palmas: a [ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/ceara/coreau.pdf) usa os dois. Ficou dentro de Granja de 1920 a 1921 e de novo a partir de 1931, e aparece em Massapê de 1933 a 1935. Exemplo inventado: Bento Jatobá nasceu em Coreaú em 1932. Procure em Palma, Palmas, Granja e Massapê. *Engana:* há outras cidades chamadas Palma e Palmas, e mudar de município não quer dizer que o livro mudou de cartório. Ficha lida em 29/12/2026. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR), na issue [341](https://github.com/jotage0410/genealogia-brasil/issues/341).
 - **Registro de nascimento feito adulto.** Muita gente nascida depois de 1889 só foi registrada em 1931 ou 1932, sem multa, pelo [Decreto nº 19.710](https://legis.senado.leg.br/norma/437557/publicacao/15619002). Sinais: irmãos de idades diferentes registrados com o mesmo oficial e o mesmo escrivão, e uma irmã já com o nome de casada entre as pessoas do registro. A data de nascimento foi dita pela família. Veja [a data não bate](../metodos/02-prova.md#a-data-não-bate-ainda-pode-ser-a-pessoa).
 - **Data esquisita no índice da Igreja.** Já vimos batismo indexado com ano de 1725 para criança nascida em 1909. Confie na data que faz sentido com os pais e abra a ficha de cada pessoa do registro.
@@ -97,6 +112,6 @@ Exemplo inventado: Bento Jatobá foi batizado em Varjota em 1905. A paróquia de
 - **Ancestry**, em 12/2026: quatro buscas por nomes de Acaraú e Bela Cruz só trouxeram homônimos de outros lugares. Não houve busca de controle nem leitura da lista de coleções, então isso não prova que falte o Ceará.
 
 ## Falta escrever
-- Arquivo da Cúria de Fortaleza e arquivos das dioceses de Crato, Sobral e outras (as secretarias paroquiais da Arquidiocese de Fortaleza já estão acima).
+- Arquivo da Cúria de Fortaleza e arquivos das dioceses de Crato, Sobral e outras (as secretarias paroquiais da Arquidiocese de Fortaleza e as listas de paróquias de Sobral e de Crato já estão acima; falta saber onde cada cúria guarda os livros antigos).
 - Que cidades e anos têm habilitação de casamento do Arquivo Público no FamilySearch.
 - Hemeroteca: procurar um nome conhecido nos jornais do Ceará.
