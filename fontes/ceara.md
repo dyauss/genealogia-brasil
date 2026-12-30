@@ -58,6 +58,18 @@ Parte desses papéis já está no FamilySearch, fora da busca por nome. Servem q
 
 Procure também o sobrenome dos irmãos. O noivo que falta pode não estar na caixa, e o processo do irmão traz o pai e a mãe.
 
+**O nascimento só abre em centro da FamilySearch? Procure a certidão dentro da habilitação.** Quem ia casar no civil entregava prova de idade, e às vezes ela é uma certidão de nascimento completa, com os quatro avós. A imagem do livro pode estar fechada, e a cópia da caixa, aberta.
+
+1. No índice do registro civil, veja se o nascimento da pessoa, ou o de um irmão, traz o aviso de que a imagem só abre em centro ou biblioteca afiliada.
+2. Descubra em que ano cada irmão casou no civil.
+3. Abra a caixa desse ano, pelos passos acima, e procure a folha impressa com o título "Certidão de nascimento".
+4. Anote o livro e a folha que ela cita, quem pediu e a data em que foi passada.
+5. Ficou guardada com outro noivo? As imagens estão fora de ordem: olhe também as folhas de antes e de depois.
+
+Exemplo inventado: o nascimento de Rita Curió, de 1902, aparece no índice, mas a imagem está fechada. O irmão, Bento, casou em 1931. Na caixa de 1931 está a certidão dele, pedida pela mãe em 1929, com os quatro avós dos dois.
+
+*Engana* porque a certidão é cópia, e muitas saíram de registro feito décadas depois do parto: os avós são o que o declarante disse naquele dia. E nem todo processo tem certidão; em muitos há só uma declaração. Testado em 29/12/2026, em um caso de Acaraú: a certidão abriu e foi lida na imagem, enquanto o nascimento de dois irmãos só abria em centro da FamilySearch. Chegamos a ela pela aba Fontes de uma ficha da árvore coletiva, e não folheando a caixa. Dica de [cassianoliveira](https://github.com/cassianoliveira), no [PR 508](https://github.com/jotage0410/genealogia-brasil/pull/508).
+
 Exemplo inventado: o casamento de Bento Jatobá na igreja só diz que ele era viúvo. Na caixa do cartório, a folha em que os noivos declaram a filiação traz o pai, a mãe e onde o pai morreu.
 
 Engana quando:
@@ -81,6 +93,22 @@ Exemplo inventado: Bento Jatobá foi batizado em Varjota em 1905. A paróquia de
 
 *Engana* porque a data de criação não diz o ano do primeiro livro nem onde os volumes estão hoje. Conferido em 29/12/2026 na região Araras: Varjota (09/02/2008) e Reriutaba (03/11/1936). Ninguém escreveu para as secretarias. Dica de [lucassoaresol](https://github.com/lucassoaresol), no [PR 223](https://github.com/jotage0410/genealogia-brasil/pull/223).
 
+## Prefeitos e vereadores: resultados das eleições de 1947 a 1992
+
+O Tribunal Regional Eleitoral do Ceará publica os [resultados das eleições de 1930 a 1994](https://www.tre-ce.jus.br/eleicao/resultados), um arquivo ZIP por ano, grátis e sem cadastro. Serve para conferir a história de que "o avô foi prefeito" ou "foi vereador": dá o nome inteiro, o partido, os votos e se a pessoa foi eleita, ficou de suplente ou perdeu.
+
+1. Veja a cidade a que o lugar pertencia naquele ano.
+2. Baixe um ano que tenha **Prefeito** ou **Vereador** na lista: 1947, 1950, 1954, 1958, 1962, 1966, 1970, 1972, 1976, 1982, 1985, 1988 e 1992. O arquivo de 1984 é só de Maracanaú.
+3. Abra a planilha `Prefeito-Vereador - Resultados dos Municípios`. Cada cidade é uma aba.
+4. Em alguns anos há também `Prefeito - Eleitos` e `Vereador - Eleitos`, com o estado inteiro numa folha só. Procure ali só o sobrenome, com Ctrl+F.
+5. Achou o nome? Com o ano e o partido, vá ao jornal da época e às atas da câmara, que podem trazer a família.
+
+Exemplo inventado: a família conta que Simão Jatobá "mandou na Vila do Ipê". Na planilha de 1954 ele está como vereador, suplente, com 37 votos. O prefeito eleito era outro.
+
+*Engana* porque a lista não dá pais, idade nem cônjuge: sozinha, é pista, e há muito xará de uma cidade para outra. O nome da aba vem cortado ("LAVRAS DA MANGA"). A grafia muda (Sousa e Souza). Os outros anos da página são de eleição para deputado, senador, governador ou presidente. Use para quem já morreu: nos anos mais novos, muita gente está viva.
+
+Testado em 29/12/2026: baixamos 1947, 1958, 1970, 1982, 1988 e 1992. Como controle, procuramos dois prefeitos que já conhecíamos por outra fonte, eleitos em 1958 e em 1970, e os dois estavam lá. Dica de [cassianoliveira](https://github.com/cassianoliveira), no [PR 510](https://github.com/jotage0410/genealogia-brasil/pull/510).
+
 ## Paróquias da Diocese de Crato (Cariri)
 
 A [Diocese de Crato](https://diocesedecrato.org/paroquias/) lista suas paróquias por região forânea. A página de cada uma traz endereço, telefone ou WhatsApp e o nome do pároco. A diocese é de 1914 e cobre o Cariri: Crato, Juazeiro do Norte, Barbalha, Milagres, Abaiara, Brejo Santo, Mauriti, Missão Velha, Jardim, Várzea Alegre, Lavras da Mangabeira, Assaré, Campos Sales e outras. A consulta é gratuita e abriu sem cadastro ou código.
@@ -93,13 +121,13 @@ Sirva-se dela para saber em que livro está um batismo ou um casamento. Muitas p
 
 Exemplo inventado: Rita Curió casou em 1955 na Vila do Ipê. A paróquia da Vila é de 1985, e a Vila foi distrito de outra cidade até 1957. O casamento está no livro da paróquia dessa outra cidade.
 
-*Engana* porque a data de criação não diz onde os livros estão hoje: alguns foram para a cúria, em Crato. O próprio site troca o nome de uma paróquia na mesma notícia ("Imaculado Coração" e "Imaculada Conceição"). Conferido em 29/12/2026: [Abaiara](https://diocesedecrato.org/abaiarenses-celebram-o-jubileu-de-prata-da-igreja-matriz-na-festa-da-pascoa/) tem paróquia só desde 06/01/1990. A cidade saiu de Milagres (IBGE), cuja paróquia é de 1850: é lá que se procura o que é de antes. Que os livros antigos estejam mesmo lá é dedução, ainda não conferida com a secretaria.
+*Engana* porque a data de criação não diz onde os livros estão hoje: alguns foram para a cúria, em Crato. O próprio site troca o nome de uma paróquia na mesma notícia ("Imaculado Coração" e "Imaculada Conceição"). Conferido em 29/12/2026: [Abaiara](https://diocesedecrato.org/abaiarenses-celebram-o-jubileu-de-prata-da-igreja-matriz-na-festa-da-pascoa/) tem paróquia só desde 06/01/1990. A cidade saiu de Milagres (IBGE), cuja paróquia é de 1850: é lá que se procura o que é de antes. Que os livros antigos estejam mesmo lá é dedução, ainda não conferida com a secretaria. Dica de [dyauss](https://github.com/dyauss), no [PR 568](https://github.com/jotage0410/genealogia-brasil/pull/568).
 
 ## Cuidados daqui
 
 - **O nome da cidade sai torto no índice.** Já vimos "Acaracu", "Acara - u" e até "Nicara - ú" para Acaraú. Deu zero com o lugar? Tire o lugar, ou procure por um pedaço do nome. O zero pode ser falso: em 12/2026, um prenome raro buscado com o lugar "Acaraú" deu zero, e a pessoa estava em dois nascimentos de lá, como mãe. Ela só apareceu na busca pelo marido, sem lugar.
 - **Cidade que mudou de nome ou de município.** Bela Cruz era Santa Cruz, distrito de Acaraú: registro antigo pode estar como Acaraú ou Santa Cruz. Marco aparece como "Marco, Santana", porque pertencia a Santana do Acaraú.
-- **Milagres tem xará na Paraíba.** Os livros "Nossa Senhora dos Milagres" fotografados pela [Biblioteca Britânica (EAP627)](https://eap.bl.uk/collection/EAP627-1-2/search) e pela Vanderbilt são de São João do Cariri, na Paraíba, e não de Milagres, no Ceará. A pista é "Cariri de Fora" no título. Visto em 29/12/2026.
+- **Milagres tem xará na Paraíba.** Os livros "Nossa Senhora dos Milagres" fotografados pela [Biblioteca Britânica (EAP627)](https://eap.bl.uk/collection/EAP627-1-2/search) e pela Vanderbilt são de São João do Cariri, na Paraíba, e não de Milagres, no Ceará. A pista é "Cariri de Fora" no título. Visto em 29/12/2026. Dica de [dyauss](https://github.com/dyauss), no [PR 568](https://github.com/jotage0410/genealogia-brasil/pull/568).
 - **Coreaú se chamava Palma até 30/12/1943**, ou Palmas: a [ficha do IBGE](https://biblioteca.ibge.gov.br/visualizacao/dtb/ceara/coreau.pdf) usa os dois. Ficou dentro de Granja de 1920 a 1921 e de novo a partir de 1931, e aparece em Massapê de 1933 a 1935. Exemplo inventado: Bento Jatobá nasceu em Coreaú em 1932. Procure em Palma, Palmas, Granja e Massapê. *Engana:* há outras cidades chamadas Palma e Palmas, e mudar de município não quer dizer que o livro mudou de cartório. Ficha lida em 29/12/2026. Dica de [MagnusIIIBR](https://github.com/MagnusIIIBR), na issue [341](https://github.com/jotage0410/genealogia-brasil/issues/341).
 - **Registro de nascimento feito adulto.** Muita gente nascida depois de 1889 só foi registrada em 1931 ou 1932, sem multa, pelo [Decreto nº 19.710](https://legis.senado.leg.br/norma/437557/publicacao/15619002). Sinais: irmãos de idades diferentes registrados com o mesmo oficial e o mesmo escrivão, e uma irmã já com o nome de casada entre as pessoas do registro. A data de nascimento foi dita pela família. Veja [a data não bate](../metodos/02-prova.md#a-data-não-bate-ainda-pode-ser-a-pessoa).
 - **Data esquisita no índice da Igreja.** Já vimos batismo indexado com ano de 1725 para criança nascida em 1909. Confie na data que faz sentido com os pais e abra a ficha de cada pessoa do registro.
